@@ -123,6 +123,7 @@ export class GrayScaleMedia
                 };
             })
             .catch(err => {
+                console.error("Error accessing the camera: ", err);
                 reject(err);
             });
         });

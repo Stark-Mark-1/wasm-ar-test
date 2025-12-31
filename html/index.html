@@ -17,8 +17,54 @@
 
     <body>
         <div id="stats"></div>
-        <img id="refIm" src="ref.jpg" width=200 height=285 style="display:none;">
-        <iframe id="arElem" src="https://en.wikipedia.org/wiki/Homography"></iframe>
+        <img id="refIm" src="https://instantappsassets.wavelaps.com/InstantAppAssets/demo4/marker.jpg" width=200 height=285 style="display:none;">
+        <!-- <iframe width="2048" height="1152" src="https://www.youtube.com/embed/D6OxfGtb6lg" title="CRICKET MEMES &amp; AMBANI WEDDING | VIPUL GOYAL| STAND-UP COMEDY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
+        <!-- <iframe id="arElem" width="983" height="553" src="https://www.youtube.com/embed/QpbJwad6v_s" title="What is Augmented Reality (AR)?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="display:none;" ></iframe> -->
+        <!-- <iframe id="arElem" src="https://en.wikipedia.org/wiki/Homography"></iframe> -->
+        <video id="arElem" width="640" height="360" controls style="display: none;">
+            <source src="events.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <!-- <div id="videoContainer" style="display: none;">
+            <iframe id="arElem" width="983" height="553" 
+                    src="https://www.youtube.com/embed/QpbJwad6v_s?autoplay=1&enablejsapi=1&mute=1" 
+                    title="What is Augmented Reality (AR)?" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    allowfullscreen></iframe>
+        </div>
+        
+        <script src="https://www.youtube.com/iframe_api"></script>
+        <script>
+            let player;
+        
+            function onYouTubeIframeAPIReady() {
+                player = new YT.Player('arElem', {
+                    events: {
+                        'onReady': onPlayerReady,
+                    }
+                });
+            }
+        
+            function onPlayerReady(event) {
+                // Optionally, you can call playVideo() here
+            }
+        
+            function showVideo() {
+                const videoContainer = document.getElementById('videoContainer');
+                videoContainer.style.display = "block";
+                player.playVideo();  // Start playing the YouTube video
+            }
+        
+            function hideVideo() {
+                const videoContainer = document.getElementById('videoContainer');
+                videoContainer.style.display = "none";
+                player.pauseVideo();  // Pause the YouTube video
+            }
+        
+            // Your existing track function goes here, modified as mentioned above
+        </script>                 -->
         <div id="loading">Loading Image Tracking Modules...</div>
     </body>
 </html>
